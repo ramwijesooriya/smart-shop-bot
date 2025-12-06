@@ -1,0 +1,15 @@
+# Ignore the virtual environment (Heavy!)
+venvsmartshopbot/
+venv/
+.env
+
+# Ignore git history
+.git/
+.gitignore
+
+# Ignore cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.DS_Store
