@@ -55,8 +55,8 @@ graph TD
     end
 
     subgraph "🛠️ Tool Layer"
-        PandasTool[📊 Inventory Tool<br/>(Pandas/Excel)]:::data
-        VectorTool[🔍 Policy Tool<br/>(Redis Vector DB)]:::data
+        PandasTool[📊 Inventory Tool<br/>"(Pandas/Excel)"]:::data
+        VectorTool[🔍 Policy Tool<br/>"(Redis Vector DB)"]:::data
     end
 
     %% Data Sources
