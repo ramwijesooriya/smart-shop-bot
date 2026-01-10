@@ -14,9 +14,10 @@ def get_inventory_agent():
     # 2. Load from RAM (Fast!)
     df = load_data()
     
-    # Using the Gemini 2.0 model as verified in your previous tests
+    # Using the Gemini 1.5 model as verified in your previous tests
     llm = ChatGoogleGenerativeAI(
-        model="gemini-2.0-flash",
+        # model="gemini-1.5-flash",
+        model="gemini-flash-lite-latest",
         temperature=0,
         google_api_key=settings.GOOGLE_API_KEY
     )

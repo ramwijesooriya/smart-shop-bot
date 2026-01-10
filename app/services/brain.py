@@ -8,7 +8,8 @@ from app.services.vector_tool import get_vector_retriever
 
 def ask_bot(question: str, shop_id: str):
     llm = ChatGoogleGenerativeAI(
-        model="gemini-2.0-flash",
+        # model="gemini-1.5-flash",
+        model="gemini-flash-lite-latest",
         google_api_key=settings.GOOGLE_API_KEY
     )
 

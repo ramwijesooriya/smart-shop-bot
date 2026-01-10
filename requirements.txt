@@ -1,18 +1,34 @@
+# Core Backend
 fastapi>=0.109.0
 uvicorn>=0.27.0
 python-dotenv>=1.0.0
-langchain>=0.3.0
-langchain-community>=0.3.0
-langchain-google-genai>=2.0.0
-langchain-pinecone>=0.2.0
-langchain-experimental>=0.3.0
+requests>=2.31.0
+pydantic>=2.7.0
+
+# AI & LangChain (STABLE 0.2.x Series)
+# We pin these to <0.3.0 to ensure your code works
+langchain>=0.2.0,<0.3.0
+langchain-core>=0.2.0,<0.3.0
+langchain-community>=0.2.0,<0.3.0
+langchain-text-splitters>=0.2.0,<0.3.0
+langchain-experimental>=0.0.50,<0.1.0
+langchain-google-genai>=1.0.0
+langchain-pinecone>=0.1.0
+
+# AI Models
+google-generativeai>=0.5.0
+pinecone-client[grpc]>=4.0.0
+openai>=1.30.0
+
+# Data & Database
 pandas>=2.2.0
 openpyxl>=3.1.2
 pypdf>=4.0.0
 redis>=5.0.0
-pinecone-client[grpc]>=5.0.0
-google-generativeai>=0.8.3
+
+# Frontend
+streamlit>=1.30.0
+
+# Utilities
 reportlab
 tabulate
-streamlit
-requests
