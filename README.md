@@ -31,6 +31,7 @@ A production-ready RAG (Retrieval-Augmented Generation) Chatbot designed for e-c
 ├── frontend.py       # Streamlit UI
 ├── Dockerfile        # Container instructions
 └── docker-compose.yml# Orchestration
+```
 
 ## 🏗️ System Architecture
 
@@ -74,3 +75,4 @@ graph TD
     
     PandasTool <-->|Read| Excel
     VectorTool <-->|Semantic Search| PDF
+    ```
